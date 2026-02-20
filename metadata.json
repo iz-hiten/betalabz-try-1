@@ -1,0 +1,8 @@
+{
+  "name": "Copy of  Betalabz - Digital Branding & Creative Studio 1.1",
+  "description": "A high-end digital branding and web services platform featuring rich animations, a pastel aesthetic, and modern UI interactions built with React and Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
